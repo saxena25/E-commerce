@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "name": "Full Face Helmet - Matte Black",
+    "price": 2999,
+    "image": "https://via.placeholder.com/300x300?text=Helmet",
+    "category": "Riding Gear",
+    "brand": "Shoei",
+    "rating": 4.5,
+    "isBestSeller": true
+  },
+  {
+    "id": 2,
+    "name": "Leather Riding Jacket",
+    "price": 5999,
+    "image": "https://via.placeholder.com/300x300?text=Jacket",
+    "category": "Riding Gear",
+    "brand": "Alpinestars",
+    "rating": 4.7,
+    "isBestSeller": false
+  },
+  {
+    "id": 3,
+    "name": "Bike Chain Lubricant",
+    "price": 499,
+    "image": "https://via.placeholder.com/300x300?text=Lubricant",
+    "category": "Maintenance",
+    "brand": "Motul",
+    "rating": 4.3,
+    "isBestSeller": true
+  },
+  {
+    "id": 4,
+    "name": "Top Box Luggage - 35L",
+    "price": 3499,
+    "image": "https://via.placeholder.com/300x300?text=Top+Box",
+    "category": "Luggage",
+    "brand": "Givi",
+    "rating": 4.6,
+    "isBestSeller": false
+  },
+  {
+    "id": 5,
+    "name": "Knee Guards",
+    "price": 1299,
+    "image": "https://via.placeholder.com/300x300?text=Knee+Guards",
+    "category": "Protection",
+    "brand": "Dainese",
+    "rating": 4.4,
+    "isBestSeller": true
+  },
+  {
+    "id": 6,
+    "name": "Exhaust System - Slip-On",
+    "price": 8999,
+    "image": "https://via.placeholder.com/300x300?text=Exhaust",
+    "category": "Maintenance",
+    "brand": "Akrapovic",
+    "rating": 4.8,
+    "isBestSeller": false
+  },
+  {
+    "id": 7,
+    "name": "Bike Cover - Waterproof",
+    "price": 799,
+    "image": "https://via.placeholder.com/300x300?text=Bike+Cover",
+    "category": "Luggage",
+    "brand": "Oxford",
+    "rating": 4.2,
+    "isBestSeller": true
+  },
+  {
+    "id": 8,
+    "name": "Riding Gloves - Leather",
+    "price": 1499,
+    "image": "https://via.placeholder.com/300x300?text=Gloves",
+    "category": "Riding Gear",
+    "brand": "Shoei",
+    "rating": 4.5,
+    "isBestSeller": false
+  },
+  {
+    "id": 9,
+    "name": "Paddock Stand",
+    "price": 2499,
+    "image": "https://via.placeholder.com/300x300?text=Paddock+Stand",
+    "category": "Maintenance",
+    "brand": "Generic",
+    "rating": 4.1,
+    "isBestSeller": true
+  },
+  {
+    "id": 10,
+    "name": "Tank Bag - 15L",
+    "price": 1999,
+    "image": "https://via.placeholder.com/300x300?text=Tank+Bag",
+    "category": "Luggage",
+    "brand": "Givi",
+    "rating": 4.3,
+    "isBestSeller": false
+  },
+  {
+    "id": 11,
+    "name": "Elbow Guards",
+    "price": 999,
+    "image": "https://via.placeholder.com/300x300?text=Elbow+Guards",
+    "category": "Protection",
+    "brand": "Alpinestars",
+    "rating": 4.4,
+    "isBestSeller": true
+  },
+  {
+    "id": 12,
+    "name": "Air Filter",
+    "price": 1299,
+    "image": "https://via.placeholder.com/300x300?text=Air+Filter",
+    "category": "Maintenance",
+    "brand": "K&N",
+    "rating": 4.6,
+    "isBestSeller": false
+  },
+  {
+    "id": 13,
+    "name": "Riding Boots",
+    "price": 3999,
+    "image": "https://via.placeholder.com/300x300?text=Boots",
+    "category": "Riding Gear",
+    "brand": "Dainese",
+    "rating": 4.7,
+    "isBestSeller": true
+  },
+  {
+    "id": 14,
+    "name": "Side Bags - 30L each",
+    "price": 4999,
+    "image": "https://via.placeholder.com/300x300?text=Side+Bags",
+    "category": "Luggage",
+    "brand": "Givi",
+    "rating": 4.5,
+    "isBestSeller": false
+  },
+  {
+    "id": 15,
+    "name": "Back Protector",
+    "price": 1799,
+    "image": "https://via.placeholder.com/300x300?text=Back+Protector",
+    "category": "Protection",
+    "brand": "Alpinestars",
+    "rating": 4.4,
+    "isBestSeller": true
+  },
+  {
+    "id": 16,
+    "name": "Carbon Fiber Exhaust",
+    "price": 15999,
+    "image": "https://via.placeholder.com/300x300?text=Carbon+Exhaust",
+    "category": "Maintenance",
+    "brand": "Akrapovic",
+    "rating": 4.9,
+    "isBestSeller": true
+  },
+  {
+    "id": 17,
+    "name": "LED Headlight Kit",
+    "price": 3499,
+    "image": "https://via.placeholder.com/300x300?text=LED+Headlight",
+    "category": "Maintenance",
+    "brand": "Generic",
+    "rating": 4.2,
+    "isBestSeller": false
+  },
+  {
+    "id": 18,
+    "name": "Racing Gloves - Carbon",
+    "price": 2999,
+    "image": "https://via.placeholder.com/300x300?text=Racing+Gloves",
+    "category": "Riding Gear",
+    "brand": "Alpinestars",
+    "rating": 4.6,
+    "isBestSeller": true
+  },
+  {
+    "id": 19,
+    "name": "GPS Navigation System",
+    "price": 8999,
+    "image": "https://via.placeholder.com/300x300?text=GPS+Navigation",
+    "category": "Maintenance",
+    "brand": "Garmin",
+    "rating": 4.5,
+    "isBestSeller": false
+  },
+  {
+    "id": 20,
+    "name": "Touring Saddlebags",
+    "price": 7999,
+    "image": "https://via.placeholder.com/300x300?text=Saddlebags",
+    "category": "Luggage",
+    "brand": "Givi",
+    "rating": 4.7,
+    "isBestSeller": true
+  },
+  {
+    "id": 21,
+    "name": "Chest Protector",
+    "price": 2499,
+    "image": "https://via.placeholder.com/300x300?text=Chest+Protector",
+    "category": "Protection",
+    "brand": "Dainese",
+    "rating": 4.3,
+    "isBestSeller": false
+  },
+  {
+    "id": 22,
+    "name": "Engine Oil - Synthetic",
+    "price": 899,
+    "image": "https://via.placeholder.com/300x300?text=Engine+Oil",
+    "category": "Maintenance",
+    "brand": "Castrol",
+    "rating": 4.4,
+    "isBestSeller": true
+  },
+  {
+    "id": 23,
+    "name": "Winter Riding Jacket",
+    "price": 8999,
+    "image": "https://via.placeholder.com/300x300?text=Winter+Jacket",
+    "category": "Riding Gear",
+    "brand": "Shoei",
+    "rating": 4.8,
+    "isBestSeller": false
+  },
+  {
+    "id": 24,
+    "name": "Bike Alarm System",
+    "price": 1999,
+    "image": "https://via.placeholder.com/300x300?text=Bike+Alarm",
+    "category": "Maintenance",
+    "brand": "Generic",
+    "rating": 4.1,
+    "isBestSeller": false
+  },
+  {
+    "id": 25,
+    "name": "Tail Bag - 25L",
+    "price": 2999,
+    "image": "https://via.placeholder.com/300x300?text=Tail+Bag",
+    "category": "Luggage",
+    "brand": "Oxford",
+    "rating": 4.5,
+    "isBestSeller": true
+  },
+  {
+    "id": 26,
+    "name": "Neck Brace",
+    "price": 3499,
+    "image": "https://via.placeholder.com/300x300?text=Neck+Brace",
+    "category": "Protection",
+    "brand": "Schuberth",
+    "rating": 4.6,
+    "isBestSeller": false
+  },
+  {
+    "id": 27,
+    "name": "Brake Pads - Ceramic",
+    "price": 1499,
+    "image": "https://via.placeholder.com/300x300?text=Brake+Pads",
+    "category": "Maintenance",
+    "brand": "Brembo",
+    "rating": 4.7,
+    "isBestSeller": true
+  },
+  {
+    "id": 28,
+    "name": "Mesh Riding Jacket",
+    "price": 4999,
+    "image": "https://via.placeholder.com/300x300?text=Mesh+Jacket",
+    "category": "Riding Gear",
+    "brand": "AGV",
+    "rating": 4.4,
+    "isBestSeller": false
+  },
+  {
+    "id": 29,
+    "name": "Bike Stand - Center",
+    "price": 1799,
+    "image": "https://via.placeholder.com/300x300?text=Bike+Stand",
+    "category": "Maintenance",
+    "brand": "Generic",
+    "rating": 4.2,
+    "isBestSeller": false
+  },
+  {
+    "id": 30,
+    "name": "Roll Bag - 20L",
+    "price": 1499,
+    "image": "https://via.placeholder.com/300x300?text=Roll+Bag",
+    "category": "Luggage",
+    "brand": "Givi",
+    "rating": 4.3,
+    "isBestSeller": true
+  },
+  {
+    "id": 31,
+    "name": "Shin Guards",
+    "price": 1199,
+    "image": "https://via.placeholder.com/300x300?text=Shin+Guards",
+    "category": "Protection",
+    "brand": "Alpinestars",
+    "rating": 4.5,
+    "isBestSeller": false
+  },
+  {
+    "id": 32,
+    "name": "Tire Pressure Monitor",
+    "price": 2499,
+    "image": "https://via.placeholder.com/300x300?text=TPMS",
+    "category": "Maintenance",
+    "brand": "Generic",
+    "rating": 4.4,
+    "isBestSeller": true
+  },
+  {
+    "id": 33,
+    "name": "Cordura Riding Pants",
+    "price": 6999,
+    "image": "https://via.placeholder.com/300x300?text=Riding+Pants",
+    "category": "Riding Gear",
+    "brand": "Dainese",
+    "rating": 4.8,
+    "isBestSeller": false
+  },
+  {
+    "id": 34,
+    "name": "Bike Cover - Indoor",
+    "price": 599,
+    "image": "https://via.placeholder.com/300x300?text=Indoor+Cover",
+    "category": "Luggage",
+    "brand": "Oxford",
+    "rating": 4.1,
+    "isBestSeller": false
+  },
+  {
+    "id": 35,
+    "name": "Racing Suit - Leather",
+    "price": 24999,
+    "image": "https://via.placeholder.com/300x300?text=Racing+Suit",
+    "category": "Riding Gear",
+    "brand": "Alpinestars",
+    "rating": 4.9,
+    "isBestSeller": true
+  }
+]
